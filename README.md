@@ -61,8 +61,6 @@ mini-udemy
 └─ README.md
 ```
 
----
-
 ## 4. Environment Variables
 
 ### Backend `.env`
@@ -179,7 +177,7 @@ Key endpoints include:
 - `CreateCourse / EditCourse` – Full editor  
 - `Teach / TeachOnboard` – Instructor onboarding
 
-## 9. Notes
+> This project was built under a strict deadline for submission.  
+> The backend is designed professionally with strong logic; the frontend is intentionally kept functional and minimal with room for future complete overhaul for frontend.
 
-This project was built under a strict deadline for submission.  
-The backend is designed professionally with strong logic; the frontend is intentionally kept functional and minimal with room for future complete overhaul for frontend.
+Thank You 💚
